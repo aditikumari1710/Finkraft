@@ -4,11 +4,7 @@ __pycache__/
 *.pyo
 
 # Virtual environments
-venv/
-.venv/
-ENV/
-env/
+venvv/
 
-# OS / editor stuff
-.DS_Store
-*.log
+
+
